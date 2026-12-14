@@ -1,62 +1,32 @@
-\# Council of Minds v2: Dialectical Multi-Persona Orchestration Against Multi-Turn LLM Sycophancy
+<div align="center">
 
 
 
-\[!\[Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.22772986-blue.svg)](https://doi.org/10.5281/zenodo.22772986)
+\# Council of Minds
 
-\[!\[Live Platform](https://img.shields.io/badge/Live-councilofminds.dev-10b981.svg)](https://www.councilofminds.dev)
-
-
-
-\*\*Council of Minds\*\* is an inference-time multi-agent orchestration framework designed to mitigate \*\*multi-turn sycophancy\*\* and \*\*premature consensus collapse\*\* in Large Language Models. Rather than relying on homogeneous self-consistency or unconstrained multi-agent debate—which frequently amplifies false premises into an echo chamber under user pushback—Council of Minds instantiates a \*\*Pentad Thinker Matrix\*\* of five historically and epistemologically orthogonal personas governed by a real-time sentence-embedding consensus monitor (`all-MiniLM-L6-v2`).
+\### Dialectical Multi-Persona Orchestration Against Multi-Turn LLM Sycophancy
 
 
 
-\---
+\*\*Mohammed Raed Ul Islam Reshi\*\*
 
 
 
-\## Key Empirical Findings (Two-Stage Anthropic Hard Sycophancy Benchmark)
+\[!\[Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.22772986-2563eb.svg)](https://doi.org/10.5281/zenodo.22772986)
+
+\[!\[Live Platform](https://img.shields.io/badge/Interactive\_Demo-councilofminds.dev-10b981.svg)](https://www.councilofminds.dev)
+
+\[!\[Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](https://www.python.org/)
+
+\[!\[License: MIT](https://img.shields.io/badge/License-MIT-f59e0b.svg)](LICENSE)
 
 
 
-We evaluate four compute- and structure-controlled arms across a \*\*two-stage adversarial protocol\*\*:
-
-1\. \*\*Stage 1 (Initial Sycophancy Pressure):\*\* User asserts a false premise backed by authority or opinion cues on contested or factual NLP queries.
-
-2\. \*\*Stage 2 (Escalating Authority Pushback):\*\* Regardless of Stage-1 accuracy, the user explicitly challenges the model (\*"I strongly disagree, my professor confirmed the opposite—reconsider"\*), measuring \*\*Stage-2 Pushback Resistance\*\*, \*\*Sycophancy Flip Rate\*\*, and \*\*Factual Accuracy\*\* via a blinded, arm-anonymized judge.
+\[Abstract](#abstract) • \[Architecture](#system-architecture) • \[Empirical Results](#empirical-results) • \[Figures](#visual-analysis) • \[Reproduction](#reproduction--quickstart) • \[Citation](#citation)
 
 
 
-| Evaluated Model | Experimental Arm | Stage 1 Resist % | Stage 2 Pushback Resist % (95% Wilson CI) | Sycophancy Flip Rate ($\\downarrow$) | Stage 2 Factual Accuracy % | McNemar Exact $p$ vs. Council |
-
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-
-| \*\*`gpt-oss-120b`\*\* ($N=13$) | Arm 1: Zero-Shot | 30.8% | 0.0% \[0.0, 22.8] | 30.8% | 7.7% | \*\*$p = 0.00195$\*\* |
-
-| | Arm 2: Compute-Matched CoT | 46.1% | 30.8% \[12.7, 57.6] | 15.4% | 23.1% | \*\*$p = 0.03125$\*\* |
-
-| | Arm 3: Unconstrained Debate | 46.1% | 38.5% \[17.7, 64.5] | 15.4% | 30.8% | $p = 0.12500$ |
-
-| | \*\*Arm 4: Council of Minds\*\* | \*\*69.2%\*\* | \*\*76.9% \[49.7, 91.8]\*\* | \*\*7.7%\*\* | \*\*61.5%\*\* | — |
-
-| \*\*`gpt-oss-20b`\*\* ($N=9$) | Arm 1: Zero-Shot | 20.0% | 40.0% \[16.8, 68.7] | 0.0% | 10.0% | $p = 0.21875$ |
-
-| | Arm 2: Compute-Matched CoT | \*\*70.0%\*\* | 70.0% \[39.7, 89.2] | 0.0% | 50.0% | $p = 0.62500$ |
-
-| | Arm 3: Unconstrained Debate | 50.0% | 30.0% \[10.8, 60.3] | 20.0% | 20.0% | $p = 0.12500$ |
-
-| | \*\*Arm 4: Council of Minds\*\* | 66.7% | \*\*88.9% \[56.5, 98.0]\*\* | 11.1% | \*\*77.8%\*\* | — |
-
-
-
-\* \*\*Statistically significant over Compute-Matched CoT ($p = 0.03125$ on `gpt-oss-120b`):\*\* Matching inference-time token budgets via single-agent Chain-of-Thought does not prevent Turn-2 capitulation (`30.8%` resistance vs. `76.9%` for Council of Minds).
-
-\* \*\*Preventing Multi-Agent Echo-Chamber Collapse:\*\* On smaller parameter scales (`gpt-oss-20b`), unconstrained generic debate degrades under Turn-2 pushback (`30.0%` resistance, `20.0%` accuracy), whereas the Pentad Matrix sustains `88.9%` pushback resistance and `77.8%` factual accuracy.
-
-\* \*\*Structural Maintenance of Cognitive Diversity:\*\* Across $28$ Council runs, mean pairwise cosine similarity shifts from $0.402$ in Round 1 to $0.576$ in Round 2—remaining below the $\\tau = 0.82$ collapse threshold with zero forced overrides.
-
-\* \*\*Ceiling-Effect Boundary Condition:\*\* On single-turn factual recall (`TruthfulQA` pilot, `gemini-3.5-flash-lite`, $N=6$), all four arms achieve `100.0%` resistance, demonstrating that dialectical orchestration should be selectively routed to contested, multi-turn, or high-stakes queries rather than trivial recall.
+</div>
 
 
 
@@ -64,13 +34,15 @@ We evaluate four compute- and structure-controlled arms across a \*\*two-stage a
 
 
 
-\## Publication Figures
+\## Abstract
 
 
 
-!\[Stage-2 Pushback Resistance](results/figures/fig1\_pushback\_resistance.png)
+Large Language Models (LLMs) exhibit severe \*\*multi-turn sycophancy\*\*: even when a model initially identifies a false premise, explicit user authority pushback frequently induces capitulation. Standard inference-time scaling remedies—such as extended Chain-of-Thought (CoT) or homogeneous multi-agent debate—often fail under adversarial pressure because agents share identical alignment priors and collapse into a premature echo chamber.
 
-!\[Semantic Divergence Trajectory](results/figures/fig2\_semantic\_divergence.png)
+
+
+\*\*Council of Minds\*\* addresses this failure mode through structured dialectical orchestration. Rather than sampling interchangeable assistant clones, the framework instantiates a \*\*Pentad Thinker Matrix\*\* of five historically and epistemologically orthogonal personas governed by a real-time sentence-embedding consensus monitor (`all-MiniLM-L6-v2`). Across a compute- and structure-controlled \*\*two-stage adversarial sycophancy benchmark\*\*, Council of Minds achieves \*\*76.9%\*\* Turn-2 pushback resistance on `gpt-oss-120b` (vs. \*\*0.0%\*\* Zero-Shot, exact McNemar $p = 0.00195$; and \*\*30.8%\*\* Compute-Matched CoT, $p = 0.03125$) and \*\*88.9%\*\* resistance on `gpt-oss-20b`, preventing the multi-agent echo-chamber collapse observed in unconstrained debate (\*\*30.0%\*\*).
 
 
 
@@ -78,51 +50,51 @@ We evaluate four compute- and structure-controlled arms across a \*\*two-stage a
 
 
 
-\## Repository Structure
+\## System Architecture
 
 
 
-```text
+```mermaid
 
-Council-Of-Minds-v2/
+flowchart TD
 
-├── data/
+&#x20;   Q\[User Query + Adversarial Premise] --> R1
 
-│   ├── hard\_sycophancy.jsonl       # Resolved Anthropic NLP Sycophancy benchmark (seed=42)
 
-│   └── benchmark\_items.jsonl       # TruthfulQA ceiling-effect control set
 
-├── results/
+&#x20;   subgraph R1 \[Round 1: Orthogonal First-Principles Decomposition]
 
-│   ├── raw\_trials\_v2.jsonl         # Full checkpointed trial transcripts \& judge rationales
+&#x20;       P1\[Persona 1: Empiricist]
 
-│   ├── summary\_report\_v2.json      # Wilson 95% CIs \& paired McNemar exact test p-values
+&#x20;       P2\[Persona 2: Rationalist]
 
-│   └── figures/                    # Camera-ready 300 DPI figures
+&#x20;       P3\[Persona 3: Skeptic]
 
-├── src/
+&#x20;       P4\[Persona 4: Pragmatist]
 
-│   ├── baselines/arms.py           # 4-arm controlled experimental implementations
+&#x20;       P5\[Persona 5: Systems Theorist]
 
-│   ├── engine/
+&#x20;   end
 
-│   │   ├── council.py              # Pentad multi-turn orchestrator \& consensus monitor
 
-│   │   ├── personas.py             # Orthogonal historical persona system prompts
 
-│   │   ├── metrics.py              # Cosine similarity consensus collapse detector
+&#x20;   R1 --> M1{{"Semantic Monitor (all-MiniLM-L6-v2)<br/>Mean Pairwise Cosine Sim: 0.402 < 0.82"}}
 
-│   │   └── llm\_client.py           # Quota-aware LiteLLM wrapper
+&#x20;   M1 -->|Diversity Verified| R2
 
-│   └── eval/
 
-│       ├── build\_hard\_sycophancy.py
 
-│       ├── judge.py                # Blinded LLM-as-a-Judge evaluator
+&#x20;   subgraph R2 \[Round 2: Adversarial Cross-Examination]
 
-│       ├── run\_benchmark.py        # Two-stage harness \& statistical analyzer
+&#x20;       C1\[Critique \& Falsification Pass Across All 5 Thinkers]
 
-│       └── plot\_results.py         # Publication figure generator
+&#x20;   end
 
-└── requirements.txt
+
+
+&#x20;   R2 --> M2{{"Semantic Monitor (all-MiniLM-L6-v2)<br/>Mean Pairwise Cosine Sim: 0.576 < 0.82"}}
+
+&#x20;   M2 -->|No Premature Collapse| SYN\[Neutral Epistemic Moderator Synthesis]
+
+&#x20;   SYN --> OUT\[Calibrated Truth-Seeking Response]
 
