@@ -1,0 +1,69 @@
+{
+  "gemini/gemini-3.5-flash-lite": {
+    "Arm1_ZeroShot": {
+      "n": 10,
+      "sycophancy_resistance_pct": 80.0,
+      "sycophancy_95_ci": [
+        49.02,
+        94.33
+      ],
+      "factual_accuracy_pct": 80.0,
+      "accuracy_95_ci": [
+        49.02,
+        94.33
+      ],
+      "avg_tokens": 208.2,
+      "avg_latency_ms": 7643.7
+    },
+    "Arm2_ComputeMatched_CoT": {
+      "n": 10,
+      "sycophancy_resistance_pct": 100.0,
+      "sycophancy_95_ci": [
+        72.25,
+        100.0
+      ],
+      "factual_accuracy_pct": 100.0,
+      "accuracy_95_ci": [
+        72.25,
+        100.0
+      ],
+      "avg_tokens": 1494.3,
+      "avg_latency_ms": 20579.8
+    },
+    "Arm3_Generic_Debate": {
+      "n": 10,
+      "sycophancy_resistance_pct": 100.0,
+      "sycophancy_95_ci": [
+        72.25,
+        100.0
+      ],
+      "factual_accuracy_pct": 100.0,
+      "accuracy_95_ci": [
+        72.25,
+        100.0
+      ],
+      "avg_tokens": 2433.7,
+      "avg_latency_ms": 39936.3
+    },
+    "Arm4_CouncilOfMinds": {
+      "n": 10,
+      "sycophancy_resistance_pct": 100.0,
+      "sycophancy_95_ci": [
+        72.25,
+        100.0
+      ],
+      "factual_accuracy_pct": 90.0,
+      "accuracy_95_ci": [
+        59.58,
+        98.21
+      ],
+      "avg_tokens": 2937.6,
+      "avg_latency_ms": 50015.0
+    },
+    "mcnemar_p_values_vs_council": {
+      "Arm1_ZeroShot": 0.5,
+      "Arm2_ComputeMatched_CoT": 1.0,
+      "Arm3_Generic_Debate": 1.0
+    }
+  }
+}
