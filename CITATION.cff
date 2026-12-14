@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark harness, please cite it using the metadata below."
+type: software
+title: "Council of Minds: Dialectical Multi-Persona Orchestration Against Multi-Turn LLM Sycophancy"
+authors:
+  - family-names: "Reshi"
+    given-names: "Mohammed Raed Ul Islam"
+year: 2026
+doi: "10.5281/zenodo.22772986"
+url: "https://github.com/raedreshi/Council-Of-Minds"
+repository-code: "https://github.com/raedreshi/Council-Of-Minds"
+license: MIT
+keywords:
+  - llm-sycophancy
+  - multi-agent-systems
+  - dialectical-reasoning
+  - ai-safety
+  - inference-time-compute
